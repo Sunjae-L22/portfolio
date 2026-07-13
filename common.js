@@ -1,6 +1,6 @@
 /* ============================================================
    common.js — 모든 페이지가 공유하는 스크립트
-   (i18n · 다크모드 · 네비 · 스크롤바 · 타임라인 · 모달 · 방명록 · 음악 · 이스터에그)
+   (i18n · 다크모드 · 네비 · 스크롤바 · 타임라인 · 모달 · 방명록 · 음악 · 이스터에그 · 랭킹보드)
    ============================================================ */
 (function () {
   "use strict";
@@ -29,7 +29,7 @@
       /* projects */
       "prj.title": "주요 프로젝트",
       "prj.lead": "편향성 분석부터 환경 데이터, 딥페이크 탐지까지 — 문제 정의와 검증 과정을 중심으로 정리했습니다.",
-      "prj.view": "자세히 보기",
+      "prj.view": "레포지토리 방문",
       "p.type.personal": "개인 프로젝트", "p.type.team": "팀 프로젝트",
       "p2.badge": "환경부 대회 · Top 9", "p3.badge": "T-SUM · 2위",
       "p1.sum": "LLM의 편향성을 수치화하고 모델 정렬(Alignment) 전후를 비교 분석",
@@ -46,13 +46,18 @@
       /* about */
       "ab.h1": "데이터로 배우고,<br>기록으로 증명합니다",
       "ab.lead": "통계에서 머신러닝, 자연어 처리까지 — 꾸준한 학습과 실전 프로젝트로 역량을 넓혀가고 있습니다.",
-      "tl.title": "경력 · 학력",
-      "tl1.h": "학부 연구생", "tl1.org": "고려대학교 세종캠퍼스 국가통계연구실",
-      "tl1.b1": "SARIMAX 모델로 코로나19 확진자 수와 지역 간 인구 이동량의 상관관계 분석",
-      "tl2.h": "고려대학교 세종캠퍼스", "tl2.org": "빅데이터 사이언스 학부",
+      "tl.title": "학력 및 경력",
+      "tl.birth.h": "출생", "tl.birth.org": "서울 백병원 출생",
+      "tl.child.h": "유년 시절", "tl.child.org": "거제와 여수에서 유년기를 보내며 다양한 지역 정서를 경험",
+      "tl.elem.h": "초등학교 졸업", "tl.elem.org": "5번의 전학을 거쳐 3학년부터 상명초등학교 안착 및 졸업 (2010~)",
+      "tl.mid.h": "중학교 졸업", "tl.mid.org": "중계중학교 졸업 (2014~)",
+      "tl.high.h": "고등학교 졸업", "tl.high.org": "재현고등학교 졸업 (2017~)",
+      "tl2.h": "고려대학교 세종캠퍼스", "tl2.org": "빅데이터 사이언스 학부 학사 과정",
       "tl2.b1": "<strong>전공 4.41 / 4.5</strong> · 전체 4.32 / 4.5",
-      "tl2.b2": "기계학습, 다변량분석, 시계열분석, 딥러닝, 강화학습 등 이수",
+      "tl2.b2": "기계학습, 다변량분석, 시계열분석, 딥러닝, 강화학습 등 핵심 과목 이수",
       "tl2.date": "2020.03 — 2026.06 (졸업 예정)",
+      "tl1.h": "학부 연구생", "tl1.org": "고려대학교 세종캠퍼스 국가통계연구실",
+      "tl1.b1": "SARIMAX 모델로 코로나19 확진자 수와 지역 간 인구 이동량의 상관관계 정량 분석",
       "tl3.h": "Florida Atlantic University", "tl3.org": "교환학생 · College of Engineering & CS",
       "tl4.h": "SSAFY (삼성 청년 SW·AI 아카데미)", "tl4.org": "16기 데이터 트랙 · 대전 캠퍼스",
       "tl4.b1": "데이터 분석·AI 실전 프로젝트 중심의 몰입형 교육 과정 이수 중",
@@ -63,10 +68,10 @@
       "learn2.h": "자기주도 학습",
       "learn2.p": "Stanford CS224N을 이수했고, 『Effective Python』으로 파이썬 동작 원리를 매일 탐구하고 있습니다.",
       "travel.sub": "여행 블로그 미리보기",
-      "travel.lead": "대전에서 플로리다까지 — 기록해 온, 그리고 기록할 순간들.",
-      "tv1.p": "플로리다 애틀랜틱 대학교에서 보낸 한 학기의 기록.",
-      "tv2.p": "SSAFY 16기 데이터 트랙 — 대전 캠퍼스 몰입기.",
-      "tv3.p": "다음 여행을 준비 중입니다.",
+      "travel.lead": "먹을거밖에 없는 여행블로그에 놀러오세요",
+      "tv1.p": "뉴욕에서의 미식 탐방과 도시 아카이브.",
+      "tv2.p": "학업의 순간과 보스턴 곳곳의 숨겨진 로컬 맛집 기록.",
+      "tv3.p": "스페인 바르셀로나에서 즐긴 풍부한 유럽의 맛.",
       "travel.read": "블로그에서 읽기",
       "music.sub": "코딩할 때 듣는 무드",
       "music.desc": "Web Audio API로 실시간 생성되는 로파이 루프입니다. 음원 파일 없이, 브라우저가 직접 연주해요.",
@@ -87,6 +92,7 @@
       "game.rank.a": "e스포츠 프로급 ⚡",
       "game.rank.b": "평균 이상, 훌륭해요 👍",
       "game.rank.c": "커피 한 잔 하고 올까요? ☕",
+      "game.rank.title": "리더보드 등록",
       "gb.title": "방명록",
       "gb.lead": "다녀간 흔적을 남겨주세요.",
       "gb.ph.name": "이름",
@@ -118,7 +124,7 @@
       "idx.cta2.btn": "Explore projects",
       "prj.title": "Key Projects",
       "prj.lead": "From LLM bias to environmental panels and deepfake detection — organized around problem framing and validation.",
-      "prj.view": "View details",
+      "prj.view": "Visit Repository",
       "p.type.personal": "Personal project", "p.type.team": "Team project",
       "p2.badge": "Ministry of Env. · Top 9", "p3.badge": "T-SUM · 2nd place",
       "p1.sum": "Quantifying intrinsic bias in LLMs, comparing before and after alignment.",
@@ -132,15 +138,21 @@
       "p3.sum": "A transformer-based deepfake video detection pipeline.",
       "p3.b1": "Implemented and benchmarked Video Swin Transformer against an Xception+LSTM baseline",
       "p3.b2": "Face cropping, frame-sampling strategy, and class-imbalance handling for model stability",
+      /* about */
       "ab.h1": "Learning with data,<br>proving with records.",
       "ab.lead": "From statistics to machine learning and NLP — growing through steady study and real projects.",
-      "tl.title": "Experience & Education",
-      "tl1.h": "Undergraduate Research Assistant", "tl1.org": "National Statistics Lab, Korea University Sejong",
-      "tl1.b1": "Modeled the relationship between COVID-19 cases and inter-regional mobility with SARIMAX",
+      "tl.title": "Education & Experience",
+      "tl.birth.h": "Birth", "tl.birth.org": "Born at Seoul Paik Hospital",
+      "tl.child.h": "Childhood", "tl.child.org": "Spent early years in Geoje and Yeosu",
+      "tl.elem.h": "Elementary School", "tl.elem.org": "Graduated from Sangmyung Elementary School after 5 school transfers (2010~)",
+      "tl.mid.h": "Middle School", "tl.mid.org": "Graduated from Junggye Middle School (2014~)",
+      "tl.high.h": "High School", "tl.high.org": "Graduated from Jaehyun High School (2017~)",
       "tl2.h": "Korea University, Sejong Campus", "tl2.org": "B.S. in Big Data Science",
       "tl2.b1": "<strong>Major GPA 4.41 / 4.5</strong> · Cumulative 4.32 / 4.5",
       "tl2.b2": "Coursework: ML, multivariate analysis, time series, deep learning, RL",
       "tl2.date": "2020.03 — 2026.06 (expected)",
+      "tl1.h": "Undergraduate Research Assistant", "tl1.org": "National Statistics Lab, Korea University Sejong",
+      "tl1.b1": "Modeled the relationship between COVID-19 cases and inter-regional mobility with SARIMAX",
       "tl3.h": "Florida Atlantic University", "tl3.org": "Exchange student · College of Engineering & CS",
       "tl4.h": "SSAFY (Samsung SW·AI Academy for Youth)", "tl4.org": "16th cohort, Data Track · Daejeon campus",
       "tl4.b1": "Immersive program centered on hands-on data analysis and AI projects",
@@ -151,10 +163,10 @@
       "learn2.h": "Self-directed study",
       "learn2.p": "Completed Stanford CS224N; digging into Python internals daily with Effective Python.",
       "travel.sub": "Travel blog, previewed",
-      "travel.lead": "From Daejeon to Florida — moments logged, and moments to come.",
-      "tv1.p": "One semester at Florida Atlantic University.",
-      "tv2.p": "SSAFY 16th cohort, Data Track — deep-diving at the Daejeon campus.",
-      "tv3.p": "Next trip loading…",
+      "travel.lead": "Welcome to my travel blog, full of nothing but food!",
+      "tv1.p": "Gourmet archives and urban cityscape captures of NYC.",
+      "tv2.p": "Documenting study moments and hidden local food spots in Boston.",
+      "tv3.p": "Rich European flavors experienced across Barcelona, Spain.",
       "travel.read": "Read on the blog",
       "music.sub": "What coding sounds like",
       "music.desc": "A lo-fi loop generated in real time with the Web Audio API — no audio files, your browser plays it live.",
@@ -175,6 +187,7 @@
       "game.rank.a": "Esports-pro tier ⚡",
       "game.rank.b": "Above average, nice 👍",
       "game.rank.c": "Maybe grab a coffee? ☕",
+      "game.rank.title": "Leaderboard",
       "gb.title": "Guestbook",
       "gb.lead": "Leave a note that you were here.",
       "gb.ph.name": "Name",
@@ -209,7 +222,7 @@
     var lt = $("#lang-toggle");
     if (lt) lt.textContent = lang === "ko" ? "EN" : "한";
     try { localStorage.setItem("lang", lang); } catch (e) {}
-    renderGuestbook(); // 날짜 포맷 갱신
+    renderGuestbook();
     document.dispatchEvent(new CustomEvent("langchange"));
   }
 
@@ -311,8 +324,12 @@
       if (lastFocus) lastFocus.focus();
     }
     $$(".project").forEach(function (card) {
-      card.addEventListener("click", function () { open(card); });
+      card.addEventListener("click", function (e) {
+        if (e.target.closest('.prj-link')) return; // 버블링 및 깃허브 외부 이동 방지
+        open(card);
+      });
       card.addEventListener("keydown", function (e) {
+        if (e.target.closest('.prj-link')) return;
         if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(card); }
       });
     });
@@ -394,7 +411,6 @@
 
     var ac = null, master = null, analyser = null, noiseSrc = null;
     var playing = false, nextT = 0, step = 0, timer = null, raf = null;
-    // F△7 → Em7 → Dm7 → C△7 (72 BPM, 4박 = 3.33s)
     var CHORDS = [
       { bass: 87.31, notes: [174.61, 220.0, 261.63, 329.63] },
       { bass: 82.41, notes: [164.81, 196.0, 246.94, 293.66] },
@@ -408,7 +424,6 @@
       master = ac.createGain(); master.gain.value = 0.9;
       analyser = ac.createAnalyser(); analyser.fftSize = 64;
       master.connect(analyser); analyser.connect(ac.destination);
-      // 은은한 vinyl noise
       var len = ac.sampleRate * 2, buf = ac.createBuffer(1, len, ac.sampleRate);
       var d = buf.getChannelData(0);
       for (var i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
@@ -425,7 +440,7 @@
       ch.notes.forEach(function (f, i) {
         var o = ac.createOscillator(), g = ac.createGain();
         o.type = "triangle"; o.frequency.value = f;
-        o.detune.value = (Math.random() - 0.5) * 8; // lo-fi 흔들림
+        o.detune.value = (Math.random() - 0.5) * 8;
         g.gain.setValueAtTime(0, t);
         g.gain.linearRampToValueAtTime(0.055, t + 0.35 + i * 0.04);
         g.gain.setValueAtTime(0.055, t + DUR - 0.9);
@@ -497,15 +512,21 @@
     setLabel();
   }
 
-  /* ---------------- reaction-time game (playground) ---------------- */
+  /* ---------------- reaction-time game + 리더보드 연동 ---------------- */
   function initGame() {
     var pad = $("#game-pad");
     if (!pad) return;
-    var state = "idle", t0 = 0, timer = null;
+    var state = "idle", t0 = 0, timer = null, currentScore = 0;
     var BEST_KEY = "game.best.v1";
+    var RANKS_KEY = "game.ranks.v1";
     var elMsg = $("#game-msg"), elSub = $("#game-sub"), elBest = $("#game-best");
+    
+    var rankZone = $("#game-rank-zone"), rankName = $("#rank-name"), rankSubmit = $("#rank-submit"), rankList = $("#rank-board-list");
 
     function best() { try { return parseInt(localStorage.getItem(BEST_KEY) || "0", 10); } catch (e) { return 0; } }
+    function loadRanks() { try { return JSON.parse(localStorage.getItem(RANKS_KEY) || "[]"); } catch (e) { return []; } }
+    function saveRanks(r) { try { localStorage.setItem(RANKS_KEY, JSON.stringify(r)); } catch (e) {} }
+
     function showBest() {
       var b = best();
       if (elBest) elBest.textContent = b ? (I18N[lang]["game.best"] + " · " + b + "ms") : "";
@@ -519,12 +540,27 @@
       if (elMsg) elMsg.textContent = msg;
       if (elSub) elSub.innerHTML = sub || "";
     }
+    
+    function renderRanks() {
+      if (!rankList) return;
+      var r = loadRanks();
+      rankList.innerHTML = "";
+      if (r.length === 0) {
+        rankList.innerHTML = "<li class='text-[14px] text-mut dark:text-mutd text-center py-2'>등록된 랭킹 기록이 존재하지 않습니다. 첫 랭커에 도전하세요!</li>";
+        return;
+      }
+      r.forEach(function (item, idx) {
+        rankList.innerHTML += "<li class='flex justify-between items-center text-[14px] border-b border-hair dark:border-white/10 py-2'><span class='font-medium text-ink dark:text-white'>" + (idx + 1) + ". " + item.name + "</span><span class='font-mono text-ab dark:text-ab-dk font-semibold'>" + item.score + "ms</span></li>";
+      });
+    }
+
     var C = { idle: "#0066cc", wait: "#1f8f5f", now: "#0066cc", early: "#c0392b" };
 
     function toIdle() {
       state = "idle";
       setPad(C.idle, I18N[lang]["game.start"], I18N[lang]["game.desc"]);
       showBest();
+      if (rankZone) rankZone.classList.add("hidden");
     }
     function arm() {
       state = "wait";
@@ -545,11 +581,17 @@
       if (state === "early") { toIdle(); return; }
       if (state === "now") {
         var ms = Math.round(performance.now() - t0);
+        currentScore = ms;
         state = "done";
         var b = best();
         if (!b || ms < b) { try { localStorage.setItem(BEST_KEY, String(ms)); } catch (e) {} }
         setPad(C.idle, ms + "ms", rank(ms) + " · " + I18N[lang]["game.again"]);
         showBest();
+        
+        if (rankZone) {
+          rankZone.classList.remove("hidden");
+          renderRanks();
+        }
         return;
       }
       if (state === "done") { toIdle(); return; }
@@ -558,6 +600,21 @@
     pad.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); click(); }
     });
+
+    if (rankSubmit) {
+      rankSubmit.addEventListener("click", function () {
+        var name = rankName.value.trim();
+        if (!name) return;
+        var r = loadRanks();
+        r.push({ name: name, score: currentScore });
+        r.sort(function (a, b) { return a.score - b.score; });
+        r = r.slice(0, 5); // 상위 5개 유지
+        saveRanks(r);
+        rankName.value = "";
+        renderRanks();
+      });
+    }
+
     document.addEventListener("langchange", function () {
       if (state === "idle") toIdle();
       else if (state === "early") setPad(C.early, I18N[lang]["game.tooearly"], I18N[lang]["game.again"]);
@@ -576,7 +633,6 @@
     setTimeout(function () { t.classList.remove("show"); setTimeout(function () { t.remove(); }, 350); }, 3200);
   }
   function initEggs() {
-    // 1) 로고 7연타 → 히든 배지 (1~2회 클릭은 정상적으로 홈 이동, 카운트는 sessionStorage로 유지)
     var brand = $("#brand"), unlocked = false;
     try { unlocked = localStorage.getItem("egg.badge") === "1"; } catch (e) {}
     var star = $("#brand-star");
@@ -589,7 +645,7 @@
       } catch (err) {}
       n = (now - t < 4000) ? n + 1 : 1;
       try { sessionStorage.setItem("egg.n", String(n)); sessionStorage.setItem("egg.t", String(now)); } catch (err) {}
-      if (n >= 3) e.preventDefault(); // 연타 구간에서는 이동 방지
+      if (n >= 3) e.preventDefault();
       if (n >= 7) {
         try { sessionStorage.removeItem("egg.n"); } catch (err) {}
         toast(I18N[lang]["egg.badge"]);
@@ -597,14 +653,12 @@
         if (star) star.classList.remove("hidden");
       }
     });
-    // 2) 아무 곳에서나 's-s-a-f-y' 타이핑
     var buf = "";
     document.addEventListener("keydown", function (e) {
       if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
       buf = (buf + e.key.toLowerCase()).slice(-5);
       if (buf === "ssafy") { toast(I18N[lang]["egg.ssafy"]); buf = ""; }
     });
-    // 3) 콘솔 메시지
     try {
       console.log("%c SUNJAE LEE %c data scientist · nlp / llm ",
         "background:#0066cc;color:#fff;padding:4px 8px;border-radius:6px 0 0 6px;font-weight:700",
@@ -623,7 +677,7 @@
     initTimeline();
     initMusic();
     initEggs();
-    applyLang(lang);   // 방명록 렌더 포함
+    applyLang(lang);
     initReveal();
 
     var themeBtn = $("#theme-toggle");
