@@ -42,7 +42,6 @@
     <p data-i18n="pg.lead" class="reveal mx-auto mt-4 max-w-[560px] text-[19px] font-light leading-[1.45] tracking-[0.1px] text-mut dark:text-mutd sm:text-[21px]"></p>
   </section>
 
-  <!-- reaction game -->
   <section class="px-4 pb-16">
     <div class="mx-auto max-w-[760px]">
       <p class="reveal text-[12px] font-semibold uppercase tracking-[0.18em] text-ab dark:text-ab-dk">Mini Game</p>
@@ -53,10 +52,18 @@
         <p id="game-sub" class="max-w-[420px] text-[15px] leading-[1.5] text-white/85"></p>
         <p id="game-best" class="mt-1 text-[13px] font-mono text-white/70"></p>
       </div>
+
+      <div id="game-rank-zone" class="reveal mt-6 hidden rounded-[18px] border border-hair bg-white p-6 dark:border-white/10 dark:bg-[#1d1d1f]">
+        <h3 class="text-[18px] font-semibold tracking-[-0.3px] mb-4 text-ink dark:text-white" data-i18n="game.rank.title">리더보드 등록</h3>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <input id="rank-name" type="text" maxlength="10" placeholder="닉네임 입력" class="h-11 rounded-full border border-hair bg-white px-5 text-[15px] outline-none transition focus:border-ab dark:border-white/15 dark:bg-black dark:focus:border-ab-dk sm:w-40" />
+          <button id="rank-submit" class="h-11 shrink-0 rounded-full bg-ab px-7 text-[15px] text-white transition hover:bg-ab-focus active:scale-95">등록하기</button>
+        </div>
+        <ul id="rank-board-list" class="mt-6 space-y-2"></ul>
+      </div>
     </div>
   </section>
 
-  <!-- guestbook -->
   <section class="bg-parch px-4 py-20 dark:bg-[#161617]">
     <div class="mx-auto max-w-[760px]">
       <p class="reveal text-[12px] font-semibold uppercase tracking-[0.18em] text-ab dark:text-ab-dk">Guestbook</p>
